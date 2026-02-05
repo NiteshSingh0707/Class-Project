@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My form</title>
+</head>
+<body>
+    <h2>This is my form.</h2>
+    <form action="#" method="post">
+        
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="Enter your name" required/><br/><br/>
+
+        <label for="Org">Organization</label>
+        <input type="text" name="organization" id="Org" placeholder="Enter your Organization name" readonly/><br/><br/>
+
+        <label for="mail">Email</label>
+        <input type="email" name="email" id="mail" placeholder="Enter your email"/><br/><br/>
+
+        <label for="num">Phone</label>
+        <input type="number" min="5" max="10" name="phone" id="num" placeholder="Enter your phone number"/><br/><br/>
+
+        <label for="">Gender</label>
+        <input type="radio" name="gender" value="male"> male
+        <input type="radio" name="gender" value="male"> female<br><br>
+
+        <label for=""><b>Subjects</b></label><br>
+        <input type="checkbox" name="subjects" value="web"> Web Technology<br>
+        <input type="checkbox" name="subjects" value="AI"> Artificial Intelligence<br>
+        <input type="checkbox" name="subjects" value="DSA"> Data Science<br>
+        <input type="checkbox" name="subjects" value="Cyber Security"> Cyber Security<br>
+        <input type="checkbox" name="subjects" value="Cloud"> Cloud Computing<br><br>
+
+        <select name="Country" id="Country">
+            <option value="nepal">Nepal</option>
+            <option value="usa">USA</option>
+            <option value="canada">Canada</option>
+            <option value="australia">Australia</option>
+            <option value="india">India</option>
+        </select><br><br>
+
+        <label for="about">About</label><br>
+        <textarea name="about" id="about"></textarea><br><br>
+
+
+        <button type="submit">Submit</button>
+        <button type="reset">Cancel</button>
+        
+
+    </form>
+</body>
+</html>

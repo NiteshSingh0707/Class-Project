@@ -1,0 +1,20 @@
+<!-- Write a XML code to store following information about student:
+Each student has a name, address, phone and website element. Address
+might appears multiple times Address has an attribute named “type” with
+value permanent and temporary Phone must be 10 digit. -->
+
+<students>
+<student>
+<name>John Doe</name>
+<address type="permanent">123 Main Street, City A, Country X</address>
+<address type="temporary">456 Elm Avenue, City B, Country Y</address>
+<phone>1234567890</phone>
+<website>https://www.johndoe.com</website>
+</student>
+<student>
+<name>Jane Smith</name>
+<address type="permanent">789 Oak Road, City C, Country Z</address>
+<phone>9876543210</phone>
+<website>https://www.janesmith.com</website>
+</student>
+</students>
